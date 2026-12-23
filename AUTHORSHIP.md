@@ -9,6 +9,8 @@ Copyright © 2026 Kabba ([@kabba536](https://github.com/kabba536))
 The texts and any images of my own in this repository are © 2026 Kabba, all rights reserved. You may link to this page and
 quote it with credit. You may not republish it as your own project.
 
+The screenshots show *The Amazing Spider-Man*, whose content belongs to its owners.
+
 ## The port
 
 The port is built on projects under the GNU General Public License v3 (see [CREDITS.md](CREDITS.md)), so its code is under
@@ -48,7 +50,8 @@ been read; its code is not used here.
 Copyright © 2026 Kabba ([@kabba536](https://github.com/kabba536))
 
 Os textos e as imagens da minha autoria neste repositório são © 2026 Kabba, todos os direitos reservados. Podes pôr um
-link para esta página e citá-la com crédito. Não a podes republicar como se fosse um projeto teu.
+link para esta página e citá-la com crédito. Não a podes republicar como se fosse um projeto teu. As capturas de ecrã
+mostram *The Amazing Spider-Man*, cujo conteúdo pertence aos seus donos.
 
 O port assenta em projetos sob a GNU GPL v3 (ver [CREDITS.md](CREDITS.md)), por isso o seu código está também sob essa
 licença, com os termos adicionais da secção 7 indicados acima. O código-fonte não está publicado aqui nesta fase e ainda
