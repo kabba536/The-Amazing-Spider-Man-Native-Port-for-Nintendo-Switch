@@ -1,0 +1,19 @@
+# Game files (never commit)
+game/
+game_root/
+*.xex
+*.xexp
+*.iso
+*.pkz
+*.bin
+
+# Local build output
+saida/
+*.nro
+*.nso
+*.elf
+*.nacp
+*.map
+logs/
+*.log
+__pycache__/

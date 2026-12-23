@@ -1,6 +1,31 @@
-# The Amazing Spider-Man Native Port for Nintendo Switch
+<p align="center">
+  <img src="images/banner.jpg" alt="The Amazing Spider-Man, native port for Nintendo Switch, by Kabba" width="100%">
+</p>
 
-**Port by Kabba ([@kabba536](https://github.com/kabba536))** · [Ler em português](README_PT.md)
+<h1 align="center">The Amazing Spider-Man Native Port for Nintendo Switch</h1>
+
+<p align="center">
+  <b>Port by Kabba (<a href="https://github.com/kabba536">@kabba536</a>)</b> · <a href="README_PT.md">Ler em português</a>
+</p>
+
+<p align="center">
+  <a href="#requirements"><img src="https://img.shields.io/badge/platform-Nintendo_Switch-e60012?style=for-the-badge" alt="Platform: Nintendo Switch"></a>
+  <a href="#status"><img src="https://img.shields.io/badge/status-in_development-f0a500?style=for-the-badge" alt="Status: in development"></a>
+  <a href="source/README.md"><img src="https://img.shields.io/badge/source-available-2ea44f?style=for-the-badge" alt="Source: available"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-1f6feb?style=for-the-badge" alt="License: GPL-3.0"></a>
+</p>
+
+<p align="center">
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#performance">Performance</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#build-it-from-source">Build it</a> ·
+  <a href="#development-roadmap">Roadmap</a> ·
+  <a href="#support-the-project">Support</a> ·
+  <a href="#credits">Credits</a>
+</p>
+
+---
 
 **tasmnx** is a native port of *The Amazing Spider-Man* for Nintendo Switch, based on the static recompilation of the original Xbox 360 executable.
 
@@ -15,14 +40,19 @@ No game files are included. You must provide your own legitimate copy of *The Am
 > - **Open world at about 24 FPS on average** in handheld mode. The target is a stable 30 FPS without overclocking.
 > - **54,458 shader variants compiled ahead of time**, so the console has far fewer to build while you play.
 > - **Custom in-game menu** opened with **L + R + D-PAD UP**.
+> - **Source code available** in [`source/`](source/README.md), under the GPL-3.0.
 >
-> This page holds no builds, no game files and no source code. Anyone offering a download of this port elsewhere is not doing so on my behalf.
+> This page holds no ready-made builds and no game files. Anyone offering a download of this port elsewhere is not doing so on my behalf.
 
-![Spider-Man above Manhattan and Central Park, running on a Nintendo Switch](images/manhattan.jpg)
+<img src="images/swing_clip.webp" alt="Swinging from the streets to the rooftops of Manhattan, recorded on a Nintendo Switch in handheld mode" width="100%">
+
+<p align="center"><i>Recorded on a Nintendo Switch in handheld mode, development build b14.</i></p>
 
 ## Screenshots
 
 All pictures were captured on a Nintendo Switch, from development builds made between 21 and 23 December 2026.
+
+![Spider-Man above Manhattan and Central Park, running on a Nintendo Switch](images/manhattan.jpg)
 
 | | |
 |---|---|
@@ -143,6 +173,17 @@ The port opens with its own boot sequence: the two project logos, then the legal
 
 tasmnx is not an emulator.
 
+```mermaid
+flowchart LR
+    A["Your own Xbox 360 disc"] --> B["Default.xex<br>PowerPC code"]
+    A --> C["Data packages<br>13,183 shader containers"]
+    B -->|"ReXGlue"| D["Native ARM64 code"]
+    C -->|"XenosRecomp + uam"| E["Native Switch shaders"]
+    D --> F(["tasmnx.nro"])
+    E --> F
+    G["reNut renderer<br>on deko3d"] --> F
+```
+
 1. **The game's code.** The original Xbox 360 PowerPC executable is translated ahead of time into native ARM64 code, with a modified ReXGlue runtime.
 2. **The graphics.** The game's Direct3D calls are intercepted and drawn by the reNut renderer on deko3d, which uses the console's GPU directly.
 3. **The shaders.** 13,183 shader containers are read from the game's own files, translated and compiled ahead of time.
@@ -183,6 +224,16 @@ There is nothing to install yet. When the first version is released, the process
 
 Please do not ask for game files. This project does not provide them and never will.
 
+## Build it from source
+
+The port's source code is in [`source/`](source/README.md): a patch against its public base, renut_nx_ultimate_base, and the scripts that build everything with Docker.
+
+```bash
+bash source/build_in_docker.sh
+```
+
+You need your own extracted copy of the game: its code and shaders are translated on your PC, from your files. There is no game code and no game data in this repository. The requirements and every step are in [source/README.md](source/README.md).
+
 ## Known limitations
 
 - The open world is still below the 30 FPS target, and docked mode is slower there than handheld mode.
@@ -199,11 +250,12 @@ Please do not ask for game files. This project does not provide them and never w
 - [x] Corrected lighting, brightness and normal maps
 - [x] Custom in-game menu
 - [x] Edge smoothing in handheld and docked mode
+- [x] Source code published
 - [ ] Stable 30 FPS in the open world, handheld, without overclocking
 - [ ] Better performance in docked mode
 - [ ] Lens flares on the lamps
 - [ ] Complete story tested from start to finish
-- [ ] First public release, with its source code
+- [ ] First public release
 
 ## Another port of this game
 
@@ -246,7 +298,7 @@ The complete list, with each project's licence, is in [CREDITS.md](CREDITS.md).
 
 ## Authorship and source code
 
-The port's code is under the GNU General Public License v3 (GPL-3.0), like the base it is built on. The source code is not published here at this stage. It will accompany the first public release.
+The port's code is under the GNU General Public License v3 (GPL-3.0), like the base it is built on. The full text is in [LICENSE](LICENSE) and the code is in [`source/`](source/README.md).
 
 Please read [AUTHORSHIP.md](AUTHORSHIP.md) before reusing anything from this page or from the port.
 

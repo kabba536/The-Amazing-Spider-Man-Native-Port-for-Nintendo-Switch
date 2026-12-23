@@ -33,6 +33,7 @@ This port exists thanks to the work of the projects below. Each keeps its own co
 ## Libraries
 
 FFmpeg, libmspack, glslang, SPIRV-Tools, Vulkan Memory Allocator, fmt, spdlog, xxHash, SIMDe, toml++, o1heap, utfcpp,
-CLI11, LZ4, ZXC, libopus, zlib, Zstandard and Dear ImGui, each under its own licence.
+CLI11, LZ4, ZXC, libopus, zlib, Zstandard and Dear ImGui, each under its own licence. The legal notice at the start uses
+the Roboto font by Google (Apache License 2.0).
 
 If your work is here and the credit is missing or wrong, please open an issue and it will be corrected.

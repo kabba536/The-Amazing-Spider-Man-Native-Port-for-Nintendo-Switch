@@ -1,6 +1,31 @@
-# The Amazing Spider-Man: port nativo para a Nintendo Switch
+<p align="center">
+  <img src="images/banner.jpg" alt="The Amazing Spider-Man, port nativo para a Nintendo Switch, de Kabba" width="100%">
+</p>
 
-**Port de Kabba ([@kabba536](https://github.com/kabba536))** · [Read in English](README.md)
+<h1 align="center">The Amazing Spider-Man: port nativo para a Nintendo Switch</h1>
+
+<p align="center">
+  <b>Port de Kabba (<a href="https://github.com/kabba536">@kabba536</a>)</b> · <a href="README.md">Read in English</a>
+</p>
+
+<p align="center">
+  <a href="#requisitos"><img src="https://img.shields.io/badge/plataforma-Nintendo_Switch-e60012?style=for-the-badge" alt="Plataforma: Nintendo Switch"></a>
+  <a href="#estado"><img src="https://img.shields.io/badge/estado-em_desenvolvimento-f0a500?style=for-the-badge" alt="Estado: em desenvolvimento"></a>
+  <a href="source/README.md"><img src="https://img.shields.io/badge/c%C3%B3digo-dispon%C3%ADvel-2ea44f?style=for-the-badge" alt="Código: disponível"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-1f6feb?style=for-the-badge" alt="Licença: GPL-3.0"></a>
+</p>
+
+<p align="center">
+  <a href="#imagens">Imagens</a> ·
+  <a href="#desempenho">Desempenho</a> ·
+  <a href="#como-funciona">Como funciona</a> ·
+  <a href="#compilar-a-partir-do-código">Compilar</a> ·
+  <a href="#plano-de-desenvolvimento">Plano</a> ·
+  <a href="#apoiar-o-projeto">Apoiar</a> ·
+  <a href="#créditos">Créditos</a>
+</p>
+
+---
 
 O **tasmnx** é um port nativo de *The Amazing Spider-Man* para a Nintendo Switch, feito a partir da recompilação estática do executável original da Xbox 360.
 
@@ -15,14 +40,19 @@ Não inclui ficheiros do jogo. Tens de usar a tua própria cópia legal de *The 
 > - **Mundo aberto a cerca de 24 FPS em média** no modo portátil. O objetivo são 30 FPS estáveis sem overclock.
 > - **54 458 variantes de shaders compiladas antecipadamente**, para a consola ter muito menos para compilar enquanto jogas.
 > - **Menu próprio dentro do jogo**, que se abre com **L + R + CIMA (D-PAD)**.
+> - **Código-fonte disponível** em [`source/`](source/README.md), sob a GPL-3.0.
 >
-> Esta página não contém versões compiladas, ficheiros do jogo nem código-fonte. Quem oferecer um download deste port noutro sítio não o faz em meu nome.
+> Esta página não contém versões já compiladas nem ficheiros do jogo. Quem oferecer um download deste port noutro sítio não o faz em meu nome.
 
-![O Homem-Aranha sobre Manhattan e o Central Park, numa Nintendo Switch](images/manhattan.jpg)
+<img src="images/swing_clip.webp" alt="A balançar das ruas até aos telhados de Manhattan, gravado numa Nintendo Switch em modo portátil" width="100%">
+
+<p align="center"><i>Gravado numa Nintendo Switch em modo portátil, versão de desenvolvimento b14.</i></p>
 
 ## Imagens
 
 Todas as imagens foram captadas numa Nintendo Switch, em versões de desenvolvimento feitas entre 21 e 23 de dezembro de 2026.
+
+![O Homem-Aranha sobre Manhattan e o Central Park, numa Nintendo Switch](images/manhattan.jpg)
 
 | | |
 |---|---|
@@ -143,6 +173,17 @@ O port abre com a sua própria sequência de arranque: os dois logótipos do pro
 
 O tasmnx não é um emulador.
 
+```mermaid
+flowchart LR
+    A["O teu disco da Xbox 360"] --> B["Default.xex<br>código PowerPC"]
+    A --> C["Pacotes Data<br>13 183 conjuntos de shaders"]
+    B -->|"ReXGlue"| D["Código ARM64 nativo"]
+    C -->|"XenosRecomp + uam"| E["Shaders nativos da Switch"]
+    D --> F(["tasmnx.nro"])
+    E --> F
+    G["Renderizador reNut<br>sobre deko3d"] --> F
+```
+
 1. **O código do jogo.** O executável PowerPC original da Xbox 360 é traduzido antecipadamente para código ARM64 nativo, com uma versão modificada do ReXGlue.
 2. **Os gráficos.** As chamadas Direct3D do jogo são intercetadas e desenhadas pelo renderizador reNut sobre o deko3d, que usa diretamente a placa gráfica da consola.
 3. **Os shaders.** São lidos 13 183 conjuntos de shaders dos ficheiros do próprio jogo, traduzidos e compilados antecipadamente.
@@ -183,6 +224,16 @@ Ainda não há nada para instalar. Quando sair a primeira versão, será mais ou
 
 Por favor, não peças ficheiros do jogo. Este projeto não os fornece nem vai fornecer.
 
+## Compilar a partir do código
+
+O código-fonte do port está em [`source/`](source/README.md): um patch sobre a sua base pública, renut_nx_ultimate_base, e os scripts que compilam tudo com Docker.
+
+```bash
+bash source/build_in_docker.sh
+```
+
+Precisas da tua própria cópia extraída do jogo: o código e os shaders são traduzidos no teu PC, a partir dos teus ficheiros. Neste repositório não há código nem dados do jogo. Os requisitos e todos os passos estão em [source/README.md](source/README.md) (em inglês).
+
 ## Limitações conhecidas
 
 - O mundo aberto ainda está abaixo do objetivo de 30 FPS, e na dock é mais lento do que em portátil.
@@ -199,11 +250,12 @@ Por favor, não peças ficheiros do jogo. Este projeto não os fornece nem vai f
 - [x] Luz, brilho e mapas de relevo corrigidos
 - [x] Menu próprio dentro do jogo
 - [x] Suavização de contornos em portátil e na dock
+- [x] Código-fonte publicado
 - [ ] 30 FPS estáveis no mundo aberto, em portátil, sem overclock
 - [ ] Melhor desempenho na dock
 - [ ] Brilho de lente nos candeeiros
 - [ ] História completa testada do princípio ao fim
-- [ ] Primeiro lançamento público, com o código-fonte
+- [ ] Primeiro lançamento público
 
 ## Outro port deste jogo
 
@@ -246,7 +298,7 @@ A lista completa, com a licença de cada projeto, está em [CREDITS.md](CREDITS.
 
 ## Autoria e código-fonte
 
-O código do port está sob a GNU General Public License v3 (GPL-3.0), tal como a base em que assenta. O código-fonte não está publicado aqui nesta fase. Vai acompanhar o primeiro lançamento público.
+O código do port está sob a GNU General Public License v3 (GPL-3.0), tal como a base em que assenta. O texto completo está em [LICENSE](LICENSE) e o código está em [`source/`](source/README.md).
 
 Lê [AUTHORSHIP.md](AUTHORSHIP.md) antes de reutilizares alguma coisa desta página ou do port.
 
