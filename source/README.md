@@ -66,8 +66,9 @@ This folder holds the source code of the port and everything needed to build `ta
 
 The first build can take a few hours. Later runs reuse the Docker volume `tasmnx-src` and only do what changed.
 
-Status of these scripts: the patch, the tools and the code generation were run from a clean base. The shader and Switch
-stages have not been run from start to finish through these scripts yet. If a step fails, please open an issue with its log.
+Status of these scripts: the patch, the tools and the translation of the game code were run from a clean base. The
+optimisation passes, the shaders and the Switch stage have not been run from start to finish through these scripts yet.
+If a step fails, please open an issue with its log.
 
 | Variable | Default | Meaning |
 |---|---|---|
