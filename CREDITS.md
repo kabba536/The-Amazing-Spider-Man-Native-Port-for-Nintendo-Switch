@@ -9,7 +9,7 @@ This port exists thanks to the work of the projects below. Each keeps its own co
 | Project | Used for | Licence |
 |---|---|---|
 | renut_nx_ultimate_base, [renut-nx](https://github.com/ChanseyIsTheBest/renut-nx), [katamari-nx](https://github.com/ChanseyIsTheBest/katamari-nx), [sa2-nx](https://github.com/ChanseyIsTheBest/sa2-nx) and other ports by ChanseyIsTheBest | The base this port started from | GPL-3.0 |
-| [reNut](https://github.com/masterspike52/reNut) by reNut and masterspike52 | The Direct3D-level renderer | Reused in the base with its author's permission, given to the base's author |
+| [reNut](https://github.com/masterspike52/reNut) by reNut and masterspike52 | The Direct3D-level renderer | Used with the author's permission |
 | [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) by Tom Clay, with portions from [Xenia](https://xenia.jp) by Ben Vanik and the Xenia contributors | Static recompilation and the runtime | BSD-3-Clause |
 | [nfsmw-nx](https://github.com/StevensND/nfsmw-nx) by StevensND | The SDK's Switch layer, profiling methods | GPL-3.0, BSD-3-Clause |
 | [NFSMW Recompiled](https://github.com/madelrandel-blip/NFSMW-Recompiled) by madelrandel-blip | The recompilation project the ports above started from | GPL-3.0 |

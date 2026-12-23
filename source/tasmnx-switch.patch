@@ -29544,7 +29544,7 @@ index 686d015d03e5840be580cb5b4241bd07f6555a31..b172e5d9bdbb85e269fe1639c53ce6f3
                          const std::string path = (std::filesystem::path(dekoDir) / (stem + ".spv")).string();
 diff --git a/dist/switch/tasmnx/CREDITOS.txt b/dist/switch/tasmnx/CREDITOS.txt
 new file mode 100644
-index 0000000000000000000000000000000000000000..1ce4236784410e397d418f82185a66c39aa7012f
+index 0000000000000000000000000000000000000000..8f4683ad81246850814dd2ccec9eae3aab8852b6
 --- /dev/null
 +++ b/dist/switch/tasmnx/CREDITOS.txt
 @@ -0,0 +1,18 @@
@@ -29555,7 +29555,7 @@ index 0000000000000000000000000000000000000000..1ce4236784410e397d418f82185a66c3
 +
 +- ibuhs: AmazingSpidermaniOS — as notas publicas sobre o jogo (setjmp, espera da GPU, fim dos sons do Wwise).
 +- ChanseyIsTheBest: renut_nx_ultimate_base (a base ultimate) e os ports que la estao juntos.
-+- reNut e masterspike52: o renderizador Direct3D (na base com autorizacao do autor, dada ao autor da base).
++- reNut e masterspike52: o renderizador Direct3D (usado com autorizacao do autor).
 +- Tom Clay: ReXGlue. A equipa do Xenia.
 +- StevensND: nfsmw-nx, a camada Switch do SDK.
 +- hedge-dev: XenosRecomp.
