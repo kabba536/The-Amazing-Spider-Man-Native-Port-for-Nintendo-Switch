@@ -32,6 +32,15 @@ I also ask that nobody sells this port.
 
 The other projects' authors keep the copyright of their own code, under their own licences.
 
+## Independence from re_tasm-nx
+
+re_tasm-nx, by daitama, is another Switch port of this game and was released before this one. Both start from the same
+public base, so most of their files are the same: that shared code belongs to the base and its authors, not to either port.
+
+On 23 December 2026 the application code and tools of both were compared by a script, line by line (lines of 32 characters
+or more). Outside the shared base, no line was found in both. The public description and commit messages of re_tasm-nx have
+been read; its code is not used here.
+
 ---
 
 # Autoria e condições de uso
@@ -44,6 +53,12 @@ link para esta página e citá-la com crédito. Não a podes republicar como se 
 O port assenta em projetos sob a GNU GPL v3 (ver [CREDITS.md](CREDITS.md)), por isso o seu código está também sob essa
 licença, com os termos adicionais da secção 7 indicados acima. O código-fonte não está publicado aqui nesta fase e ainda
 não foi lançada nenhuma versão.
+
+O re_tasm-nx, de daitama, é outro port deste jogo para a Switch e foi lançado antes deste. Ambos partem da mesma base
+pública, por isso a maior parte dos ficheiros é igual: esse código é da base e dos seus autores. A 23 de dezembro de 2026, o
+código da aplicação e as ferramentas dos dois foram comparados por um script, linha a linha (linhas de 32 ou mais
+caracteres). Fora da base comum, não foi encontrada nenhuma linha presente nos dois. A descrição pública e as mensagens dos
+commits do re_tasm-nx foram lidas; o seu código não é usado aqui.
 
 Em resumo, se usares este trabalho:
 

@@ -18,23 +18,30 @@ In development, tested on a real console.
 |---|---|
 | Boot, menus and videos | Working |
 | First story missions and indoor areas | Playable, being tested |
-| Open world (Manhattan) | Playable, still below the 30 fps target |
-| Audio | Working, with occasional cuts under load |
+| Open world (Manhattan) | Playable, about 24 fps on average in handheld mode; still below the 30 fps target |
+| Audio | Working; the cuts under load were not seen again in the latest console test |
 
-The goal is a stable 30 fps in handheld mode on the console's stock clocks. That is the current work.
+The goal is a stable 30 fps in handheld mode without overclocking. That is the current work.
 
 ## Features
 
 - In-game options menu (L + R + Up): language, resolution, dynamic resolution, anti-aliasing, frame rate limit,
   brightness and an FPS counter
 - Handheld and docked modes
-- Never changes the console's clocks by itself
+- No overclocking: in handheld mode it only selects one of the system's own GPU profiles (460.8 MHz, can be turned off)
 
 ## What you will need
 
 - A Nintendo Switch able to run homebrew
 - Your own legally obtained copy of the Xbox 360 game. This project does not provide game files and never will: please
   do not ask for them.
+
+## Another port of this game
+
+[re_tasm-nx](https://github.com/daitama/re_tasm-nx) by daitama is a different Switch port of the same game, and it was
+released first, on 22 December 2026. The two are separate projects that start from the same public base,
+renut_nx_ultimate_base (GPL-3.0). Mine began on 20 December 2026 and uses none of re_tasm-nx's code: see
+[AUTHORSHIP.md](AUTHORSHIP.md).
 
 ## Authorship
 
@@ -71,15 +78,23 @@ Em desenvolvimento, testado numa consola real.
 |---|---|
 | Arranque, menus e vídeos | A funcionar |
 | Primeiras missões da história e interiores | Jogáveis, em testes |
-| Mundo aberto (Manhattan) | Jogável, ainda abaixo do objetivo de 30 fps |
-| Áudio | A funcionar, com cortes ocasionais em zonas pesadas |
+| Mundo aberto (Manhattan) | Jogável, cerca de 24 fps em média no modo portátil; ainda abaixo do objetivo de 30 fps |
+| Áudio | A funcionar; os cortes em zonas pesadas não voltaram a aparecer no último teste na consola |
 
-O objetivo são 30 fps estáveis em modo portátil, com os clocks de origem da consola. É esse o trabalho atual.
+O objetivo são 30 fps estáveis em modo portátil, sem overclock: o port só escolhe um dos perfis de GPU do próprio sistema
+(460,8 MHz, pode ser desligado). É esse o trabalho atual.
 
 ### O que vai ser preciso
 
 - Uma Nintendo Switch capaz de correr homebrew
 - A tua própria cópia legal do jogo da Xbox 360. Este projeto não fornece ficheiros do jogo: por favor, não os peças.
+
+### Outro port deste jogo
+
+O [re_tasm-nx](https://github.com/daitama/re_tasm-nx), de daitama, é um port diferente do mesmo jogo para a Switch e foi
+lançado primeiro, a 22 de dezembro de 2026. São projetos separados que partem da mesma base pública,
+renut_nx_ultimate_base (GPL-3.0). O meu começou a 20 de dezembro de 2026 e não usa código do re_tasm-nx: ver
+[AUTHORSHIP.md](AUTHORSHIP.md).
 
 ### Autoria e avisos
 
