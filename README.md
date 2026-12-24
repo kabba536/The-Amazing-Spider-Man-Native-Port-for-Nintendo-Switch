@@ -44,6 +44,8 @@ No game files are included. You must provide your own legitimate copy of *The Am
 >
 > This page holds no ready-made builds and no game files. Anyone offering a download of this port elsewhere is not doing so on my behalf.
 
+https://github.com/user-attachments/assets/56c2b94d-313b-4348-a74c-7dd34d51d1dd
+
 <img src="images/swing_clip.webp" alt="Swinging from the streets to the rooftops of Manhattan, recorded on a Nintendo Switch in handheld mode" width="100%">
 
 <p align="center"><i>Recorded on a Nintendo Switch in handheld mode, development build b14.</i></p>
