@@ -105,7 +105,7 @@ Start it from the Homebrew Menu in title mode. The port writes its settings file
 ## Notes
 
 - The icon in the patch is the project's own logo. To use another one, replace `tools/switch/icon/tasmnx_icon.jpg` (256×256) before stage 2.
-- The port is in development. Expect rough edges, and please say which commit you built when you report a problem.
+- Work on the port continues. Expect rough edges, and please say which commit you built when you report a problem.
 - Building does not give you the game: the NRO does nothing without your own copy on the SD card.
 
 ## Licence

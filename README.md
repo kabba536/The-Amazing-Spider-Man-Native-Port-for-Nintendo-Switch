@@ -10,12 +10,14 @@
 
 <p align="center">
   <a href="#requirements"><img src="https://img.shields.io/badge/platform-Nintendo_Switch-e60012?style=for-the-badge" alt="Platform: Nintendo Switch"></a>
-  <a href="#status"><img src="https://img.shields.io/badge/status-in_development-f0a500?style=for-the-badge" alt="Status: in development"></a>
+  <a href="https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest"><img src="https://img.shields.io/badge/download-v0.1.0-2ea44f?style=for-the-badge" alt="Download v0.1.0"></a>
   <a href="source/README.md"><img src="https://img.shields.io/badge/source-available-2ea44f?style=for-the-badge" alt="Source: available"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-1f6feb?style=for-the-badge" alt="License: GPL-3.0"></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest"><b>Download</b></a> ·
+  <a href="#installation">Installation</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#performance">Performance</a> ·
   <a href="#how-it-works">How it works</a> ·
@@ -34,15 +36,15 @@ Swing through Manhattan directly on Nintendo Switch hardware, with a native rend
 No game files are included. You must provide your own legitimate copy of *The Amazing Spider-Man* for Xbox 360.
 
 > [!IMPORTANT]
-> **tasmnx is in active development and has not been released yet.**
+> **tasmnx v0.1.0, the first public release, is available: [download it here](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest).**
 >
-> - **Playable on a real console.** The menus, the videos, the first chapters of the story and the open world of Manhattan all run on a Nintendo Switch.
-> - **Open world at about 24 FPS on average** in handheld mode. The target is a stable 30 FPS without overclocking.
+> - **Playable on a real console.** The menus, the videos, the first chapters of the story and the open world of Manhattan all run on a Nintendo Switch. The full story has not been played from start to finish yet.
+> - **Open world at about 24 FPS on average** in handheld mode. The target is a stable 30 FPS without overclocking, and work on it continues.
 > - **54,458 shader variants compiled ahead of time**, so the console has far fewer to build while you play.
 > - **Custom in-game menu** opened with **L + R + D-PAD UP**.
 > - **Source code available** in [`source/`](source/README.md), under the GPL-3.0.
 >
-> This page holds no ready-made builds and no game files. Anyone offering a download of this port elsewhere is not doing so on my behalf.
+> No game files are included: you need your own copy of the game. Download the port only from this page. Anyone offering it elsewhere is not doing so on my behalf.
 
 https://github.com/user-attachments/assets/56c2b94d-313b-4348-a74c-7dd34d51d1dd
 
@@ -74,7 +76,7 @@ The bar at the top of some pictures is a system monitor. It shows the frame rate
 | Docked mode | **Playable**, about 20 FPS in the open world, being optimized |
 | Audio | **Working**; the cuts heard in heavy areas did not return in the latest console test |
 | Complete story, from start to finish | Not tested yet |
-| Public release | Not yet |
+| Public release | **[v0.1.0](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest)** |
 
 ## Performance
 
@@ -195,8 +197,6 @@ The goal is to preserve the original game while making the best use of the Ninte
 
 ## Requirements
 
-These are the requirements of the current development builds. They may change before the first release.
-
 - A Nintendo Switch running custom firmware, such as Atmosphère.
 - Your own legitimate copy of *The Amazing Spider-Man* for Xbox 360 (title ID `415608B5`).
 - Approximately 9 GB of free space on the SD card.
@@ -206,9 +206,7 @@ Overclocking is not required.
 
 ## Installation
 
-There is nothing to install yet. When the first version is released, the process will be close to this:
-
-1. Extract the release package to the root of the SD card. The port goes to:
+1. Download `tasmnx_0.1.0.zip` from the [latest release](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest) and extract it to the root of the SD card. The port goes to:
 
    ```text
    sdmc:/switch/tasmnx/
@@ -222,7 +220,9 @@ There is nothing to install yet. When the first version is released, the process
 
    This folder must contain `Default.xex`, `nxeart`, `Data/` and `Video/`.
 
-3. Open any installed game while holding **R** to enter the Homebrew Menu in title mode, then select **The Amazing Spider-Man**.
+3. Open any installed game while holding **R** to enter the Homebrew Menu in title mode, then select **The Amazing Spider-Man**. Do not start it from the Album.
+
+Keep `deko3d_shaders.bin` and `deko3d_shaders.bin.idx` next to `tasmnx.nro`. They are the shaders compiled ahead of time: without them the game stutters while the console compiles them.
 
 Please do not ask for game files. This project does not provide them and never will.
 
@@ -253,11 +253,11 @@ You need your own extracted copy of the game: its code and shaders are translate
 - [x] Custom in-game menu
 - [x] Edge smoothing in handheld and docked mode
 - [x] Source code published
+- [x] First public release (v0.1.0)
 - [ ] Stable 30 FPS in the open world, handheld, without overclocking
 - [ ] Better performance in docked mode
 - [ ] Lens flares on the lamps
 - [ ] Complete story tested from start to finish
-- [ ] First public release
 
 ## Another port of this game
 
@@ -265,7 +265,7 @@ You need your own extracted copy of the game: its code and shaders are translate
 
 ## Questions and feedback
 
-Open a GitHub issue. There is no public release yet, so please do not report problems with builds obtained elsewhere: they do not come from this project.
+Open a GitHub issue and say which version you use, whether you play docked or handheld, and where in the game it happened. `LEIA-ME.txt`, in the package, explains how to turn the logs on. Please do not report problems with builds obtained elsewhere: they do not come from this project.
 
 Do not upload game files, disc images or personal data.
 

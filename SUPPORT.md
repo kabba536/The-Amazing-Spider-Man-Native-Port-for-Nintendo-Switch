@@ -1,6 +1,6 @@
 # Support tasmnx
 
-tasmnx is a free, non-commercial community project. It has not been released yet; when it is, no payment will be required to use it.
+tasmnx is a free, non-commercial community project. No payment is required to use it.
 
 ## Financial support
 

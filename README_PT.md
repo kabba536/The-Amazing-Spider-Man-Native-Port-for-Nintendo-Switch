@@ -10,12 +10,14 @@
 
 <p align="center">
   <a href="#requisitos"><img src="https://img.shields.io/badge/plataforma-Nintendo_Switch-e60012?style=for-the-badge" alt="Plataforma: Nintendo Switch"></a>
-  <a href="#estado"><img src="https://img.shields.io/badge/estado-em_desenvolvimento-f0a500?style=for-the-badge" alt="Estado: em desenvolvimento"></a>
+  <a href="https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest"><img src="https://img.shields.io/badge/download-v0.1.0-2ea44f?style=for-the-badge" alt="Download da v0.1.0"></a>
   <a href="source/README.md"><img src="https://img.shields.io/badge/c%C3%B3digo-dispon%C3%ADvel-2ea44f?style=for-the-badge" alt="Código: disponível"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-1f6feb?style=for-the-badge" alt="Licença: GPL-3.0"></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest"><b>Download</b></a> ·
+  <a href="#instalação">Instalação</a> ·
   <a href="#imagens">Imagens</a> ·
   <a href="#desempenho">Desempenho</a> ·
   <a href="#como-funciona">Como funciona</a> ·
@@ -34,15 +36,15 @@ Balança por Manhattan diretamente no hardware da Nintendo Switch, com um render
 Não inclui ficheiros do jogo. Tens de usar a tua própria cópia legal de *The Amazing Spider-Man* para a Xbox 360.
 
 > [!IMPORTANT]
-> **O tasmnx está em desenvolvimento e ainda não foi lançado.**
+> **O tasmnx v0.1.0, a primeira versão pública, já está disponível: [descarrega-o aqui](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest).**
 >
-> - **Jogável numa consola real.** Os menus, os vídeos, os primeiros capítulos da história e o mundo aberto de Manhattan já correm numa Nintendo Switch.
-> - **Mundo aberto a cerca de 24 FPS em média** no modo portátil. O objetivo são 30 FPS estáveis sem overclock.
+> - **Jogável numa consola real.** Os menus, os vídeos, os primeiros capítulos da história e o mundo aberto de Manhattan já correm numa Nintendo Switch. A história completa ainda não foi jogada do princípio ao fim.
+> - **Mundo aberto a cerca de 24 FPS em média** no modo portátil. O objetivo são 30 FPS estáveis sem overclock, e o trabalho continua.
 > - **54 458 variantes de shaders compiladas antecipadamente**, para a consola ter muito menos para compilar enquanto jogas.
 > - **Menu próprio dentro do jogo**, que se abre com **L + R + CIMA (D-PAD)**.
 > - **Código-fonte disponível** em [`source/`](source/README.md), sob a GPL-3.0.
 >
-> Esta página não contém versões já compiladas nem ficheiros do jogo. Quem oferecer um download deste port noutro sítio não o faz em meu nome.
+> Não inclui ficheiros do jogo: precisas da tua própria cópia. Descarrega o port só a partir desta página. Quem o oferecer noutro sítio não o faz em meu nome.
 
 <img src="images/swing_clip.webp" alt="A balançar das ruas até aos telhados de Manhattan, gravado numa Nintendo Switch em modo portátil" width="100%">
 
@@ -72,7 +74,7 @@ A barra no topo de algumas imagens é um monitor do sistema. Mostra os FPS e as 
 | Modo dock | **Jogável**, cerca de 20 FPS no mundo aberto, em otimização |
 | Áudio | **A funcionar**; os cortes em zonas pesadas não voltaram a aparecer no último teste na consola |
 | História completa, do princípio ao fim | Ainda não testada |
-| Lançamento público | Ainda não |
+| Lançamento público | **[v0.1.0](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest)** |
 
 ## Desempenho
 
@@ -193,8 +195,6 @@ O objetivo é preservar o jogo original e aproveitar o melhor possível o hardwa
 
 ## Requisitos
 
-São os requisitos das versões de desenvolvimento atuais. Podem mudar até ao primeiro lançamento.
-
 - Uma Nintendo Switch com custom firmware, como o Atmosphère.
 - A tua própria cópia legal de *The Amazing Spider-Man* para a Xbox 360 (título `415608B5`).
 - Cerca de 9 GB livres no cartão SD.
@@ -204,9 +204,7 @@ Não é preciso overclock.
 
 ## Instalação
 
-Ainda não há nada para instalar. Quando sair a primeira versão, será mais ou menos assim:
-
-1. Extrai o pacote para a raiz do cartão SD. O port fica em:
+1. Descarrega o `tasmnx_0.1.0.zip` da [versão mais recente](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest) e extrai-o para a raiz do cartão SD. O port fica em:
 
    ```text
    sdmc:/switch/tasmnx/
@@ -220,7 +218,9 @@ Ainda não há nada para instalar. Quando sair a primeira versão, será mais ou
 
    Esta pasta tem de conter `Default.xex`, `nxeart`, `Data/` e `Video/`.
 
-3. Abre qualquer jogo instalado com o **R** premido para entrares no Homebrew Menu em modo título, e escolhe **The Amazing Spider-Man**.
+3. Abre qualquer jogo instalado com o **R** premido para entrares no Homebrew Menu em modo título, e escolhe **The Amazing Spider-Man**. Não o arranques pelo Álbum.
+
+Mantém o `deko3d_shaders.bin` e o `deko3d_shaders.bin.idx` ao lado do `tasmnx.nro`. São os shaders já compilados: sem eles o jogo engasga enquanto a consola os compila.
 
 Por favor, não peças ficheiros do jogo. Este projeto não os fornece nem vai fornecer.
 
@@ -251,11 +251,11 @@ Precisas da tua própria cópia extraída do jogo: o código e os shaders são t
 - [x] Menu próprio dentro do jogo
 - [x] Suavização de contornos em portátil e na dock
 - [x] Código-fonte publicado
+- [x] Primeiro lançamento público (v0.1.0)
 - [ ] 30 FPS estáveis no mundo aberto, em portátil, sem overclock
 - [ ] Melhor desempenho na dock
 - [ ] Brilho de lente nos candeeiros
 - [ ] História completa testada do princípio ao fim
-- [ ] Primeiro lançamento público
 
 ## Outro port deste jogo
 
@@ -263,7 +263,7 @@ O [re_tasm-nx](https://github.com/daitama/re_tasm-nx), de daitama, é um port di
 
 ## Perguntas e opiniões
 
-Abre uma issue no GitHub. Ainda não há nenhuma versão pública, por isso não comuniques problemas de versões obtidas noutro sítio: não vêm deste projeto.
+Abre uma issue no GitHub e diz que versão usas, se jogas na dock ou em portátil, e em que parte do jogo aconteceu. O `LEIA-ME.txt`, no pacote, explica como ligar os registos. Não comuniques problemas de versões obtidas noutro sítio: não vêm deste projeto.
 
 Não envies ficheiros do jogo, imagens de disco nem dados pessoais.
 

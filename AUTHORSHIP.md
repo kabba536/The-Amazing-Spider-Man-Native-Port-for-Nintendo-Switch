@@ -14,7 +14,7 @@ The screenshots show *The Amazing Spider-Man*, whose content belongs to its owne
 ## The port
 
 The port is built on projects under the GNU General Public License v3 (see [CREDITS.md](CREDITS.md)), so its code is under
-that licence too: see [LICENSE](LICENSE). The source code is in [`source/`](source/README.md). No build has been released.
+that licence too: see [LICENSE](LICENSE). The source code is in [`source/`](source/README.md), and the builds are on the [releases page](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest).
 
 For the parts written by Kabba for this port, the following additional terms apply, as section 7 of the GPL v3 allows:
 
@@ -55,7 +55,7 @@ mostram *The Amazing Spider-Man*, cujo conteúdo pertence aos seus donos.
 
 O port assenta em projetos sob a GNU GPL v3 (ver [CREDITS.md](CREDITS.md)), por isso o seu código está também sob essa
 licença (ver [LICENSE](LICENSE)), com os termos adicionais da secção 7 indicados acima. O código-fonte está em
-[`source/`](source/README.md). Ainda não foi lançada nenhuma versão.
+[`source/`](source/README.md) e as versões prontas na [página de lançamentos](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch/releases/latest).
 
 O re_tasm-nx, de daitama, é outro port deste jogo para a Switch e foi lançado antes deste. Ambos partem da mesma base
 pública, por isso a maior parte dos ficheiros é igual: esse código é da base e dos seus autores. A 23 de dezembro de 2026, o
