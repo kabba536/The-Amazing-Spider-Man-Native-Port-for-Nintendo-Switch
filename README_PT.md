@@ -46,6 +46,8 @@ Não inclui ficheiros do jogo. Tens de usar a tua própria cópia legal de *The 
 >
 > Não inclui ficheiros do jogo: precisas da tua própria cópia. Descarrega o port só a partir desta página. Quem o oferecer noutro sítio não o faz em meu nome.
 
+https://github.com/user-attachments/assets/56c2b94d-313b-4348-a74c-7dd34d51d1dd
+
 <img src="images/swing_clip.webp" alt="A balançar das ruas até aos telhados de Manhattan, gravado numa Nintendo Switch em modo portátil" width="100%">
 
 <p align="center"><i>Gravado numa Nintendo Switch em modo portátil, versão de desenvolvimento b14.</i></p>
