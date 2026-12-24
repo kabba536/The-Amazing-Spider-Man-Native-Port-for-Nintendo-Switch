@@ -102,7 +102,7 @@ Medido numa Nintendo Switch real com a versão de desenvolvimento b14, a partir 
 | b9 | 21 de dezembro | O perfil de GPU de 460,8 MHz do próprio sistema em portátil, mais shaders | 14–20 FPS |
 | b13 | 22 de dezembro | Código otimizado com um perfil gravado no mundo aberto | cerca de 21 FPS |
 | b14 | 22 de dezembro | Sombras distantes redesenhadas menos vezes, melhor ordem das tarefas | cerca de 24 FPS |
-| b15 | 23 de dezembro | Memória pedida mais cedo, correções nas sombras, no carregamento e na dock | Falta o teste na consola |
+| b15 | 23 de dezembro | Memória pedida mais cedo, correções nas sombras, no carregamento e na dock | Corre bem na consola, ainda por medir |
 
 São sessões de jogo diferentes, não um teste controlado. O valor da b14 foi medido a 432 linhas e o da b13 a 456.
 

@@ -102,7 +102,7 @@ Measured on a real Nintendo Switch with development build b14, from the logs the
 | b9 | 21 December | The system's 460.8 MHz GPU profile in handheld mode, more shaders | 14–20 FPS |
 | b13 | 22 December | Code optimized with a profile recorded in the open world | about 21 FPS |
 | b14 | 22 December | Distant shadows redrawn less often, better thread order | about 24 FPS |
-| b15 | 23 December | Memory fetched earlier, fixes for shadows, loading and docked mode | Console test pending |
+| b15 | 23 December | Memory fetched earlier, fixes for shadows, loading and docked mode | Runs well on the console, not measured yet |
 
 These are separate play sessions, not a controlled benchmark. The b14 figure was measured at 432 lines and the b13 one at 456.
 
